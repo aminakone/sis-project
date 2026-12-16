@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
+trap 'echo "status.sh failed (exit $?)" >&2' ERR
 
 cd "$(dirname "$0")/.."
 # shellcheck disable=SC1091
